@@ -70,4 +70,5 @@ Open the `.pbix` file in Power BI Desktop. If prompted, update data-source paths
 This project demonstrates data preparation, dimensional modeling, DAX, and interactive business intelligence reporting.
 
 ## Author
-[Your Name] | [LinkedIn] | [Portfolio]
+[Bhawana]
+| [LinkedIn] | [Portfolio]
